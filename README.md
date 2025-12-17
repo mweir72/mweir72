@@ -1,16 +1,36 @@
-## Hi there 👋
+# Michael Weir
 
-<!--
-**mweir72/mweir72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineer focused on electromechanical systems, dynamic
+modeling and simulation, and applied data science. I combine hands-on
+electromechanical development with physics-based analytical modeling,
+using Python and MATLAB to characterize system behavior and variability
+through Monte Carlo and Bayesian methods.
 
-Here are some ideas to get you started:
+My graduate coursework in AI/Robotics, probability, advanced fluid
+mechanics, engineering mathematics, and applied algorithms reinforces
+a strong interest in complex, physics-based systems. I am particularly
+drawn to simulation-, controls-, and embedded engineering work
+at the intersection of hardware, modeling, and software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+**OscillatingAirfoilSim**  
+Time-domain simulation framework for oscillating airfoils using
+quasi-steady aerodynamic model, supporting parameter sweeps,
+Monte Carlo analysis, and a deployed web interface.
+
+- Repository: https://github.com/mweir72/OscillatingAirfoilSim  
+- Live demo: https://bumblebeesim.onrender.com
+
+## Technical Stack
+- Python, MATLAB
+- NumPy, Matplotlib
+- FastAPI (REST APIs)
+- JavaScript, HTML/CSS (lightweight front-end integration)
+- Docker
+
+## Areas of Interest
+- Electromechanical systems
+- Modeling & Simulation (M&S)
+- Applied Data Science
+
+LinkedIn: https://www.linkedin.com/in/michaelweir2/
